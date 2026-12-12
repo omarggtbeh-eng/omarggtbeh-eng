@@ -1,9 +1,15 @@
-![Omar Mohamed — Machine Learning and Natural Language Processing](banner.svg)
+<p align="center">
+  <img src="banner.svg" width="100%" alt="Hi, I'm Omar Mohamed • Machine Learning and NLP • Alexandria University">
+</p>
 
-I'm a third-year AI student at **Alexandria University** focused on **machine learning** and **natural language processing**. I build models that work with text and tabular data, then turn them into apps people can try.
+<p align="center">
+  <a href="https://www.linkedin.com/in/omar-mohamed-50913b337/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>&nbsp;
+  <a href="mailto:omarggtbeh@yahoo.com"><img src="https://img.shields.io/badge/Email-087F77?style=for-the-badge&amp;logo=maildotru&amp;logoColor=white" alt="Email"></a>&nbsp;
+  <a href="https://github.com/omarggtbeh-eng?tab=repositories"><img src="https://img.shields.io/badge/Repositories-252D42?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositories"></a>
+</p>
 
-I’m especially interested in how models handle ambiguity. When an email sounds both formal and friendly, for example, I want to see how close the model’s scores are for those two labels.
+<h3 align="center">Skills &amp; Tools</h3>
 
-**Tools I use** · Python, SQL, pandas, NumPy, scikit-learn, XGBoost and Streamlit
-
-[Connect with me on LinkedIn](https://www.linkedin.com/in/omar-mohamed-50913b337/)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,mysql,sklearn,git,github,vscode&amp;theme=dark" alt="Python, MySQL, scikit-learn, Git, GitHub and VS Code">
+</p>
