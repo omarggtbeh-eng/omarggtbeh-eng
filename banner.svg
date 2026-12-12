@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Omar Mohamed • Machine Learning and Computer Vision">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Omar Mohamed • Machine Learning and Natural Language Processing">
 <defs><linearGradient id="bg" x2="1" y2=".5"><stop stop-color="#091322"/><stop offset="1" stop-color="#182441"/></linearGradient>
 <linearGradient id="wave"><stop stop-color="#5edcdb" stop-opacity="0"/><stop offset=".38" stop-color="#61ebd9"/><stop offset=".76" stop-color="#949cff"/><stop offset="1" stop-color="#c499ff"/></linearGradient></defs>
 <style>@keyframes flow {to {stroke-dashoffset:-214}} @media (prefers-reduced-motion:no-preference){.pulse{animation:flow 7s linear infinite}}</style>
@@ -51,4 +51,4 @@
 <path d="M 562 282 C 715 278 750 374 872 223 S 1095 -70 1230 30" fill="none" stroke="url(#wave)" stroke-width="1.4" opacity=".65"/>
 <g font-family="Arial, sans-serif"><text x="62" y="77" fill="#72ebda" font-size="19" font-weight="bold" letter-spacing="4">AI  /  ALEXANDRIA UNIVERSITY</text>
 <text x="58" y="166" fill="#f6f9ff" font-size="78" font-weight="bold" letter-spacing="-3">Omar Mohamed</text>
-<text x="62" y="226" fill="#cfdaef" font-size="30">Machine Learning  ·  Computer Vision</text></g></svg>
+<text x="62" y="226" fill="#cfdaef" font-size="30">Machine Learning  ·  NLP</text></g></svg>
