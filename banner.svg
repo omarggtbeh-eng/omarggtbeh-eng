@@ -3,7 +3,7 @@
 <linearGradient id="wave"><stop stop-color="#5edcdb" stop-opacity="0"/><stop offset=".38" stop-color="#61ebd9"/><stop offset=".76" stop-color="#949cff"/><stop offset="1" stop-color="#c499ff"/></linearGradient></defs>
 <style>@keyframes flow {to {stroke-dashoffset:-214}} @media (prefers-reduced-motion:no-preference){.pulse{animation:flow 7s linear infinite}}</style>
 <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
-<path d="M 562 182 C 715 188 750 -144 872 95 S 1095 390 1230 172" fill="none" stroke="url(#wave)" stroke-width="1.4" opacity=".65"/>
+<g id="ripple" transform="translate(610 24) scale(.52 .84)"><path d="M 562 182 C 715 188 750 -144 872 95 S 1095 390 1230 172" fill="none" stroke="url(#wave)" stroke-width="1.4" opacity=".65"/>
 <path d="M 562 184.632 C 715 190.368 750 -130.368 872 98.3684 S 1095 377.895 1230 168.263" fill="none" stroke="url(#wave)" stroke-width="1.4" opacity=".65"/>
 <path class="pulse" d="M 562 184.632 C 715 190.368 750 -130.368 872 98.3684 S 1095 377.895 1230 168.263" fill="none" stroke="url(#wave)" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 212" style="animation-delay:-0.16s"/>
 <path d="M 562 187.263 C 715 192.737 750 -116.737 872 101.737 S 1095 365.789 1230 164.526" fill="none" stroke="url(#wave)" stroke-width="1.4" opacity=".65"/>
@@ -49,6 +49,7 @@
 <path d="M 562 279.368 C 715 275.632 750 360.368 872 219.632 S 1095 -57.8947 1230 33.7368" fill="none" stroke="url(#wave)" stroke-width="1.4" opacity=".65"/>
 <path class="pulse" d="M 562 279.368 C 715 275.632 750 360.368 872 219.632 S 1095 -57.8947 1230 33.7368" fill="none" stroke="url(#wave)" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 212" style="animation-delay:-5.84s"/>
 <path d="M 562 282 C 715 278 750 374 872 223 S 1095 -70 1230 30" fill="none" stroke="url(#wave)" stroke-width="1.4" opacity=".65"/>
-<g font-family="Arial, sans-serif"><text x="62" y="77" fill="#72ebda" font-size="19" font-weight="bold" letter-spacing="4">AI  /  ALEXANDRIA UNIVERSITY</text>
-<text x="58" y="166" fill="#f6f9ff" font-size="78" font-weight="bold" letter-spacing="-3">Omar Mohamed</text>
-<text x="62" y="226" fill="#cfdaef" font-size="30">Machine Learning  ·  NLP</text></g></svg>
+</g><use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#ripple" transform="rotate(180 600 150)"/>
+<g text-anchor="middle" font-family="Arial,sans-serif"><text x="600" y="77" fill="#79ecdb" font-size="21" font-weight="bold" letter-spacing="4">ALEXANDRIA UNIVERSITY</text>
+<text x="600" y="166" fill="#fafbff" font-size="66" font-weight="bold" letter-spacing="-2">Hi, I'm Omar Mohamed</text>
+<text x="600" y="228" fill="#cedaf2" font-size="34">Machine Learning  ·  NLP</text></g></svg>
