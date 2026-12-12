@@ -2,7 +2,7 @@
   <img src="banner.svg" width="100%" alt="Hi, I'm Omar Mohamed • Machine Learning and NLP • Alexandria University">
 </p>
 
-<p align="center">I build machine learning apps in Python, from classifying email tone to predicting student outcomes.</p>
+<p align="center">I'm a machine learning engineer with experience in natural language processing (NLP) and predictive modeling.</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/omar-mohamed-50913b337/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>&nbsp;
