@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Omar Mohamed • Machine Learning and Computer Vision">
+<defs><linearGradient id="bg" x2="1" y2=".5"><stop stop-color="#091322"/><stop offset="1" stop-color="#182441"/></linearGradient>
+<linearGradient id="wave"><stop stop-color="#5edcdb" stop-opacity="0"/><stop offset=".38" stop-color="#61ebd9"/><stop offset=".76" stop-color="#949cff"/><stop offset="1" stop-color="#c499ff"/></linearGradient></defs>
+<style>@keyframes flow {to {stroke-dashoffset:-214}} @media (prefers-reduced-motion:no-preference){.pulse{animation:flow 7s linear infinite}}</style>
+<rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+<path d="M 562 182 C 715 188 750 -144 872 95 S 1095 390 1230 172" fill="none" stroke="url(#wave)" stroke-width="1.4" opacity=".65"/>
+<path d="M 562 184.632 C 715 190.368 750 -130.368 872 98.3684 S 1095 377.895 1230 168.263" fill="none" stroke="url(#wave)" stroke-width="1.4" opacity=".65"/>
+<path class="pulse" d="M 562 184.632 C 715 190.368 750 -130.368 872 98.3684 S 1095 377.895 1230 168.263" fill="none" stroke="url(#wave)" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 212" style="animation-delay:-0.16s"/>
+<path d="M 562 187.263 C 715 192.737 750 -116.737 872 101.737 S 1095 365.789 1230 164.526" fill="none" stroke="url(#wave)" stroke-width="1.4" opacity=".65"/>
+<path d="M 562 189.895 C 715 195.105 750 -103.105 872 105.105 S 1095 353.684 1230 160.789" fill="none" stroke="url(#wave)" stroke-width="1.4" opacity=".65"/>
+<path d="M 562 192.526 C 715 197.474 750 -89.4737 872 108.474 S 1095 341.579 1230 157.053" fill="none" stroke="url(#wave)" stroke-width="1.4" opacity=".65"/>
+<path d="M 562 195.158 C 715 199.842 750 -75.8421 872 111.842 S 1095 329.474 1230 153.316" fill="none" stroke="url(#wave)" stroke-width="1.4" opacity=".65"/>
+<path d="M 562 197.789 C 715 202.211 750 -62.2105 872 115.211 S 1095 317.368 1230 149.579" fill="none" stroke="url(#wave)" stroke-width="1.4" opacity=".65"/>
+<path d="M 562 200.421 C 715 204.579 750 -48.5789 872 118.579 S 1095 305.263 1230 145.842" fill="none" stroke="url(#wave)" stroke-width="1.4" opacity=".65"/>
+<path class="pulse" d="M 562 200.421 C 715 204.579 750 -48.5789 872 118.579 S 1095 305.263 1230 145.842" fill="none" stroke="url(#wave)" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 212" style="animation-delay:-1.11s"/>
+<path d="M 562 203.053 C 715 206.947 750 -34.9474 872 121.947 S 1095 293.158 1230 142.105" fill="none" stroke="url(#wave)" stroke-width="1.4" opacity=".65"/>
+<path d="M 562 205.684 C 715 209.316 750 -21.3158 872 125.316 S 1095 281.053 1230 138.368" fill="none" stroke="url(#wave)" stroke-width="1.4" opacity=".65"/>
+<path d="M 562 208.316 C 715 211.684 750 -7.68421 872 128.684 S 1095 268.947 1230 134.632" fill="none" stroke="url(#wave)" stroke-width="1.4" opacity=".65"/>
+<path d="M 562 210.947 C 715 214.053 750 5.94737 872 132.053 S 1095 256.842 1230 130.895" fill="none" stroke="url(#wave)" stroke-width="1.4" opacity=".65"/>
+<path d="M 562 213.579 C 715 216.421 750 19.5789 872 135.421 S 1095 244.737 1230 127.158" fill="none" stroke="url(#wave)" stroke-width="1.4" opacity=".65"/>
+<path d="M 562 216.211 C 715 218.789 750 33.2105 872 138.789 S 1095 232.632 1230 123.421" fill="none" stroke="url(#wave)" stroke-width="1.4" opacity=".65"/>
+<path class="pulse" d="M 562 216.211 C 715 218.789 750 33.2105 872 138.789 S 1095 232.632 1230 123.421" fill="none" stroke="url(#wave)" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 212" style="animation-delay:-2.05s"/>
+<path d="M 562 218.842 C 715 221.158 750 46.8421 872 142.158 S 1095 220.526 1230 119.684" fill="none" stroke="url(#wave)" stroke-width="1.4" opacity=".65"/>
+<path d="M 562 221.474 C 715 223.526 750 60.4737 872 145.526 S 1095 208.421 1230 115.947" fill="none" stroke="url(#wave)" stroke-width="1.4" opacity=".65"/>
+<path d="M 562 224.105 C 715 225.895 750 74.1053 872 148.895 S 1095 196.316 1230 112.211" fill="none" stroke="url(#wave)" stroke-width="1.4" opacity=".65"/>
+<path d="M 562 226.737 C 715 228.263 750 87.7368 872 152.263 S 1095 184.211 1230 108.474" fill="none" stroke="url(#wave)" stroke-width="1.4" opacity=".65"/>
+<path d="M 562 229.368 C 715 230.632 750 101.368 872 155.632 S 1095 172.105 1230 104.737" fill="none" stroke="url(#wave)" stroke-width="1.4" opacity=".65"/>
+<path d="M 562 232 C 715 233 750 115 872 159 S 1095 160 1230 101" fill="none" stroke="url(#wave)" stroke-width="1.4" opacity=".65"/>
+<path class="pulse" d="M 562 232 C 715 233 750 115 872 159 S 1095 160 1230 101" fill="none" stroke="url(#wave)" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 212" style="animation-delay:-3.00s"/>
+<path d="M 562 234.632 C 715 235.368 750 128.632 872 162.368 S 1095 147.895 1230 97.2632" fill="none" stroke="url(#wave)" stroke-width="1.4" opacity=".65"/>
+<path d="M 562 237.263 C 715 237.737 750 142.263 872 165.737 S 1095 135.789 1230 93.5263" fill="none" stroke="url(#wave)" stroke-width="1.4" opacity=".65"/>
+<path d="M 562 239.895 C 715 240.105 750 155.895 872 169.105 S 1095 123.684 1230 89.7895" fill="none" stroke="url(#wave)" stroke-width="1.4" opacity=".65"/>
+<path d="M 562 242.526 C 715 242.474 750 169.526 872 172.474 S 1095 111.579 1230 86.0526" fill="none" stroke="url(#wave)" stroke-width="1.4" opacity=".65"/>
+<path d="M 562 245.158 C 715 244.842 750 183.158 872 175.842 S 1095 99.4737 1230 82.3158" fill="none" stroke="url(#wave)" stroke-width="1.4" opacity=".65"/>
+<path d="M 562 247.789 C 715 247.211 750 196.789 872 179.211 S 1095 87.3684 1230 78.5789" fill="none" stroke="url(#wave)" stroke-width="1.4" opacity=".65"/>
+<path class="pulse" d="M 562 247.789 C 715 247.211 750 196.789 872 179.211 S 1095 87.3684 1230 78.5789" fill="none" stroke="url(#wave)" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 212" style="animation-delay:-3.95s"/>
+<path d="M 562 250.421 C 715 249.579 750 210.421 872 182.579 S 1095 75.2632 1230 74.8421" fill="none" stroke="url(#wave)" stroke-width="1.4" opacity=".65"/>
+<path d="M 562 253.053 C 715 251.947 750 224.053 872 185.947 S 1095 63.1579 1230 71.1053" fill="none" stroke="url(#wave)" stroke-width="1.4" opacity=".65"/>
+<path d="M 562 255.684 C 715 254.316 750 237.684 872 189.316 S 1095 51.0526 1230 67.3684" fill="none" stroke="url(#wave)" stroke-width="1.4" opacity=".65"/>
+<path d="M 562 258.316 C 715 256.684 750 251.316 872 192.684 S 1095 38.9474 1230 63.6316" fill="none" stroke="url(#wave)" stroke-width="1.4" opacity=".65"/>
+<path d="M 562 260.947 C 715 259.053 750 264.947 872 196.053 S 1095 26.8421 1230 59.8947" fill="none" stroke="url(#wave)" stroke-width="1.4" opacity=".65"/>
+<path d="M 562 263.579 C 715 261.421 750 278.579 872 199.421 S 1095 14.7368 1230 56.1579" fill="none" stroke="url(#wave)" stroke-width="1.4" opacity=".65"/>
+<path class="pulse" d="M 562 263.579 C 715 261.421 750 278.579 872 199.421 S 1095 14.7368 1230 56.1579" fill="none" stroke="url(#wave)" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 212" style="animation-delay:-4.89s"/>
+<path d="M 562 266.211 C 715 263.789 750 292.211 872 202.789 S 1095 2.63158 1230 52.4211" fill="none" stroke="url(#wave)" stroke-width="1.4" opacity=".65"/>
+<path d="M 562 268.842 C 715 266.158 750 305.842 872 206.158 S 1095 -9.47368 1230 48.6842" fill="none" stroke="url(#wave)" stroke-width="1.4" opacity=".65"/>
+<path d="M 562 271.474 C 715 268.526 750 319.474 872 209.526 S 1095 -21.5789 1230 44.9474" fill="none" stroke="url(#wave)" stroke-width="1.4" opacity=".65"/>
+<path d="M 562 274.105 C 715 270.895 750 333.105 872 212.895 S 1095 -33.6842 1230 41.2105" fill="none" stroke="url(#wave)" stroke-width="1.4" opacity=".65"/>
+<path d="M 562 276.737 C 715 273.263 750 346.737 872 216.263 S 1095 -45.7895 1230 37.4737" fill="none" stroke="url(#wave)" stroke-width="1.4" opacity=".65"/>
+<path d="M 562 279.368 C 715 275.632 750 360.368 872 219.632 S 1095 -57.8947 1230 33.7368" fill="none" stroke="url(#wave)" stroke-width="1.4" opacity=".65"/>
+<path class="pulse" d="M 562 279.368 C 715 275.632 750 360.368 872 219.632 S 1095 -57.8947 1230 33.7368" fill="none" stroke="url(#wave)" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 212" style="animation-delay:-5.84s"/>
+<path d="M 562 282 C 715 278 750 374 872 223 S 1095 -70 1230 30" fill="none" stroke="url(#wave)" stroke-width="1.4" opacity=".65"/>
+<g font-family="Arial, sans-serif"><text x="62" y="77" fill="#72ebda" font-size="19" font-weight="bold" letter-spacing="4">AI  /  ALEXANDRIA UNIVERSITY</text>
+<text x="58" y="166" fill="#f6f9ff" font-size="78" font-weight="bold" letter-spacing="-3">Omar Mohamed</text>
+<text x="62" y="226" fill="#cfdaef" font-size="30">Machine Learning  ·  Computer Vision</text></g></svg>
